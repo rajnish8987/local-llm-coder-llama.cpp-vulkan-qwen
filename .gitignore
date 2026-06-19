@@ -1,0 +1,14 @@
+# Ignore downloaded llama.cpp binaries
+bin/
+
+# Ignore large downloaded models
+models/
+
+# Ignore temporary download files
+*.zip
+llama_vulkan_temp.zip
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
